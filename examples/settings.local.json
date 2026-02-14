@@ -1,0 +1,35 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node hooks/bridge-hook.js"
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "mcp__ai-bridge__write_checkpoint",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node hooks/bridge-hook.js"
+          }
+        ]
+      }
+    ]
+  },
+  "permissions": {
+    "allow": [
+      "mcp__ai-bridge__get_bridge_status",
+      "mcp__ai-bridge__write_checkpoint",
+      "mcp__ai-bridge__read_constitution",
+      "mcp__ai-bridge__read_guidance",
+      "mcp__ai-bridge__read_checkpoints",
+      "mcp__ai-bridge__ack_guidance"
+    ]
+  }
+}
