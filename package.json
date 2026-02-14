@@ -1,0 +1,19 @@
+{
+  "name": "ai-bridge-mcp",
+  "version": "0.4.0",
+  "description": "MCP server for bidirectional AI-to-AI communication. Enables async collaboration between coding agents (terminal) and advisory agents (chat) without the human acting as message relay.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "ai-bridge-mcp": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "keywords": ["mcp", "ai", "bridge", "multi-agent", "collaboration"],
+  "author": "R.J. Orndorff LLC",
+  "license": "MIT"
+}
